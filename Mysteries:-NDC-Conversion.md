@@ -60,7 +60,6 @@ Fixing this peculiar side effect results in [an unseemly patch with an extra var
 2. Why doesn't it work in `Outer Wilds/Particles/Additive-1`?
 
 ## Sample of fragment shaders affected
-
 - Outer Wilds/Effects/Flame-1
 - Outer Wilds/Effects/Smoke Column-4
 - Outer Wilds/Effects/Volumetric Light-6
@@ -71,3 +70,6 @@ Fixing this peculiar side effect results in [an unseemly patch with an extra var
 - Outer Wilds/Particles/Additive-1
 - Outer Wilds/Particles/Alpha-12
 - Outer Wilds/Particles/Cutoff-114
+
+# Notes
+- Similar fixup in [SPIRV-Cross](https://github.com/KhronosGroup/SPIRV-Cross/blob/e8b30cc31d23cfdf33669fbffb5711bd6c7a0325/spirv_hlsl.cpp#L2729)
